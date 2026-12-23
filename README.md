@@ -75,12 +75,6 @@ Run the development server:
 
 npm run dev
 
-Open in browser:
-
-http://localhost:3000
-
-
-
 🎯 Purpose of This Project
 
 The main goal of this repository is to:
